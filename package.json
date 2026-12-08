@@ -1,0 +1,27 @@
+{
+  "name": "redis-use-cases",
+  "version": "1.0.0",
+  "description": "Production-grade monorepo demonstrating the 7 core real-world use cases of Redis in Node.js & TypeScript.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "demo:01": "tsx use-cases/01-caching/src/demo.ts",
+    "demo:02": "tsx use-cases/02-session-management/src/demo.ts",
+    "demo:03": "tsx use-cases/03-rate-limiting/src/demo.ts",
+    "demo:04": "tsx use-cases/04-realtime-leaderboards/src/demo.ts",
+    "demo:05": "tsx use-cases/05-messaging-queues-streams/src/demo.ts",
+    "demo:06": "tsx use-cases/06-distributed-locking/src/demo.ts",
+    "demo:07": "tsx use-cases/07-geospatial-and-analytics/src/demo.ts",
+    "verify:all": "tsx scripts/verify-all.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ioredis": "^5.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
